@@ -1,10 +1,11 @@
 # Environment
 
-Processor: amd64
-OS: adJ/OpenBSD 7.1
-Shell: zsh
+* Processor: amd64
+* OS: adJ/OpenBSD 7.1
+* Shell: zsh
 
 # Building
+
 Following https://github.com/oracle/truffleruby/blob/master/doc/contributor/workflow.md I notice that bash  is required:
 
         doas pkg_add bash
