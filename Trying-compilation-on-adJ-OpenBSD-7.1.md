@@ -42,10 +42,11 @@ FAILED (pid 82558 exit 1): unset JAVA_HOME; \
   /home/vtamara/.mx/jdks/labsjdk-ce-11-jvmci-22.3-b04
 ```
 
-Installing the jdk-11 and setting JAVA_HOME produces:
+Installing the standard jdk-11 package for OpenBSD and setting JAVA_HOME produces:
 
 ```
- % export JAVA_HOME=/usr/local/jdk-11/
+% doas pkg_add jdk-11.0.14.9.1p0v0
+% export JAVA_HOME=/usr/local/jdk11/
 truffleruby jtportable % bin/jt build
 Kernel version changed since last build: "" -> "7"
 Error during command: build
@@ -67,10 +68,3 @@ OpenJDK Runtime Environment (build 11.0.14+9-1)
 OpenJDK 64-Bit Server VM (build 11.0.14+9-1, mixed mode)
 ```
 
-
-g commit -m "bin/jt more portable" -a
-g Error during command: lint fast HEAD
-/home/vtamara/comp/truffle/truffleruby/tool/jt.rb:2287:in `install_eclipse': Installing Eclipse is only available on Linux and macOS currently (RuntimeError)
-        from /home/vtamara/comp/truffle/truffleruby/tool/jt.rb:2952:in `lint'
-        from /home/vtamara/comp/truffle/truffleruby/tool/jt.rb:3119:in `main'
-        from /home/vtamara/comp/truffle/truffleruby/tool/jt.rb:3128:in `<main>'
