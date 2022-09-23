@@ -13,7 +13,7 @@ Following https://github.com/oracle/truffleruby/blob/master/doc/contributor/work
 Improving `bin/jt` is required to use bash. See https://github.com/oracle/truffleruby/pull/2737
 
 
-Running `bin/jt build` without setting JAVA_HOME tries to download and compile jdk-11, but it produces:
+Running `bin/jt build` without setting `JAVA_HOME` tries to download and compile jdk-11, but it produces:
 ```
 $ unset JAVA_HOME; \
   /home/vtamara/comp/truffle/mx/mx \
